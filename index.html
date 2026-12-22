@@ -1,0 +1,240 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#ff1493">
+
+<title>Happy Birthday Jihan 💗</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    min-height: 100svh;
+    width: 100%;
+    background: linear-gradient(135deg,#ff1493,#ff69b4,#ff00aa);
+    font-family: 'Trebuchet MS', sans-serif;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow-x: hidden;
+    padding: 25px 15px;
+}
+
+.container {
+    text-align: center;
+    width: 100%;
+    max-width: 500px;
+    position: relative;
+    z-index: 2;
+    padding: 15px 0;
+}
+
+h1 {
+    font-size: clamp(27px,8vw,42px);
+    line-height: 1.2;
+    font-weight: 900;
+    text-shadow: 0 0 10px white, 0 0 25px #ff0080;
+    animation: bounce 2s infinite;
+}
+
+.subtitle {
+    font-size: clamp(14px,4vw,18px);
+    margin: 15px 0 25px;
+}
+
+/* FOTO FULL TANPA TERPOTONG */
+
+.photo-frame {
+    width: 75%;
+    max-width: 230px;
+    margin: auto;
+    padding: 6px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 0 20px white, 0 0 30px #ff00aa;
+    animation: float 3s ease-in-out infinite;
+}
+
+.photo-frame img {
+    width: 100%;
+    height: auto;
+    max-height: 40vh;
+    object-fit: contain;
+    display: block;
+    border-radius: 14px;
+}}
+
+.photo-caption {
+    margin-top: 24px;
+    font-size: clamp(14px,4vw,19px);
+    font-weight: bold;
+}
+
+button {
+    margin-top: 25px;
+    min-height: 52px;
+    min-width: 160px;
+    padding: 14px 35px;
+    border: 3px solid white;
+    border-radius: 50px;
+    background: white;
+    color: #ff1493;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 0 20px white;
+    transition: 0.3s;
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+}
+
+button:hover {
+    transform: scale(1.08);
+    background: #ff1493;
+    color: white;
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+/* DEKORASI */
+
+.decoration {
+    position: fixed;
+    top: -30px;
+    font-size: 24px;
+    animation: fall linear infinite;
+    z-index: 1;
+    pointer-events: none;
+}
+
+@keyframes bounce {
+    0%,100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+}
+
+@keyframes float {
+    0%,100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+@keyframes fall {
+    from { transform: translateY(-5vh) rotate(0); }
+    to { transform: translateY(110vh) rotate(360deg); }
+}
+
+/* HP KECIL */
+
+@media(max-width:380px) {
+    .container {
+        padding: 5px 0;
+    }
+
+    .photo-frame {
+        max-width: 290px;
+    }
+
+    .subtitle {
+        margin: 12px 0 18px;
+    }
+}
+
+/* TABLET */
+
+@media(min-width:600px) {
+    .container {
+        max-width: 600px;
+    }
+
+    .photo-frame {
+        max-width: 400px;
+    }
+}
+
+/* MODE LANDSCAPE */
+
+@media(orientation:landscape) and (max-height:550px) {
+    .container {
+        max-width: 650px;
+    }
+
+    .photo-frame {
+        max-width: 230px;
+    }
+
+    .photo-frame img {
+        max-height: 38vh;
+    }
+
+    .subtitle {
+        margin: 8px 0 12px;
+    }
+
+    button {
+        margin-top: 15px;
+    }
+}
+
+@media(prefers-reduced-motion:reduce) {
+    *,*::before,*::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🎀 HAPPY BIRTHDAY 🎀</h1>
+    <h1>JIHAN 💗</h1>
+
+    <p class="subtitle">
+        ✨ Today is your special day! ✨
+    </p>
+
+    <div class="photo-frame">
+        <img src="foto.jpeg" alt="Foto Jihan">
+    </div>
+
+    <p class="photo-caption">
+        💕 A special day for a special person 💕
+    </p>
+
+    <button onclick="window.location.href='ucapan.html'">
+        LANJUT 💗
+    </button>
+
+</div>
+
+<script>
+const emojis = ["💗","💕","✨","🎀","💖","🌸"];
+
+for(let i = 0; i < 20; i++) {
+    let el = document.createElement("div");
+
+    el.className = "decoration";
+    el.innerHTML = emojis[Math.floor(Math.random()*emojis.length)];
+
+    el.style.left = Math.random()*100 + "vw";
+    el.style.animationDuration = (5+Math.random()*6)+"s";
+    el.style.animationDelay = Math.random()*5+"s";
+
+    document.body.appendChild(el);
+}
+</script>
+
+</body>
+</html>

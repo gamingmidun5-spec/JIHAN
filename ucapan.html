@@ -1,0 +1,147 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#ff1493">
+
+<title>Special For Jihan 💗</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    min-height: 100svh;
+    background: linear-gradient(135deg,#ff1493,#ff69b4,#ff00aa);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Trebuchet MS',sans-serif;
+    color: white;
+    text-align: center;
+    padding: max(25px,env(safe-area-inset-top)) 18px;
+}
+
+.content {
+    width: 100%;
+    max-width: 500px;
+    animation: muncul 1.2s ease;
+}
+
+h1 {
+    font-size: clamp(30px,8vw,45px);
+    text-shadow: 0 0 15px white;
+    margin-bottom: 25px;
+}
+
+.message {
+    background: rgba(255,255,255,0.2);
+    border: 2px solid white;
+    border-radius: 25px;
+    padding: 25px 20px;
+    box-shadow: 0 0 25px rgba(255,255,255,.5);
+    font-size: clamp(15px,4vw,18px);
+    line-height: 1.8;
+}
+
+.message p {
+    margin-bottom: 15px;
+}
+
+.message p:last-child {
+    margin-bottom: 0;
+}
+
+.heart {
+    font-size: 55px;
+    margin: 25px 0;
+    animation: detak 1s infinite;
+}
+
+button {
+    margin-top: 25px;
+    padding: 14px 35px;
+    min-height: 50px;
+    border: none;
+    border-radius: 50px;
+    background: white;
+    color: #ff1493;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    touch-action: manipulation;
+}
+
+@keyframes muncul {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes detak {
+    50% { transform: scale(1.2); }
+}
+
+@media(prefers-reduced-motion:reduce) {
+    *,*::before,*::after {
+        animation: none !important;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="content">
+
+    <h1>HAPPY BIRTHDAY JIHAN! 🎂</h1>
+
+    <div class="message">
+
+        <p>Selamat ulang tahun, Jihan! 💗</p>
+
+        <p>
+            Hari ini adalah hari spesial untuk seseorang
+            yang juga spesial.
+        </p>
+
+        <p>
+            Semoga semua harapan dan impianmu
+            bisa tercapai.
+        </p>
+
+        <p>
+            Semoga selalu diberikan kebahagiaan,
+            kesehatan, dan banyak alasan untuk tersenyum.
+        </p>
+
+        <p>
+            Jangan pernah berhenti menjadi dirimu
+            yang luar biasa! 🌸
+        </p>
+
+    </div>
+
+    <div class="heart">💖</div>
+
+    <p>Untuk Teman Tercinta,Jihan Puki🎀</p>
+
+    <button onclick="window.location.href='kenangan.html'">
+        LANJUT 💗
+    </button>
+
+</div>
+
+</body>
+</html>
